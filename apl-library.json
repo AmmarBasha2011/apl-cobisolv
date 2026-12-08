@@ -1,0 +1,20 @@
+{
+  "name": "cobisolv",
+  "package": "cobisolv",
+  "version": "1.0.0",
+  "title": "مكتبة cobisolv — مكتبة cobisolv للغة APL للغة APL",
+  "description": "مكتبة cobisolv للغة APL. كلمات عربية للغة APL تلف حزمة cobisolv.",
+  "entry": "cobisolv_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cobisolv"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cobisolv"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cobisolv"
+}
