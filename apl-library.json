@@ -3,7 +3,7 @@
  "package": "cobisolv",
  "version": "1.0.0",
  "title": "مكتبة cobisolv للغة APL",
- "description": "مكتبة cobisolv للغة APL. كلمات عربية للغة APL تلف حزمة cobisolv.",
+ "description": "بناء مسائل التحسين وحلّها بأسماء عربية: المتغيرات، والمتغيرات الثنائية، وتحويلها إلى تعبير.",
  "entry": "cobisolv_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
